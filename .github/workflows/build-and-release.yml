@@ -48,7 +48,7 @@ jobs:
 
       # 5. 执行构建与测试（如果测试失败，后续步骤会全部中止）
       - name: Build & Test
-        run: ./gradlew build --no-daemon
+        run: ./gradlew build --refresh-dependencies --no-daemon
 
       # 6. 收集并过滤 jar 文件（排除 sources 和 dev 包）
       - name: Collect jars
