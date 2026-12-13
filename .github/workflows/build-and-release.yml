@@ -7,11 +7,13 @@ on:
       - "26.3-Fabric"
       - "26.3-Neoforge"
       - "26.4-Fabric"
+      - "26.4.1-Fabric"
     tags:
       - "26.2-Fabric"
       - "26.3-Fabric"
       - "26.3-Neoforge"
       - "26.4-Fabric"
+      - "26.4.1-Fabric"
   pull_request:
     branches:
       - "main"
